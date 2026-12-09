@@ -4,6 +4,8 @@ using UnityEngine.InputSystem;
 public class Cubezilla : MonoBehaviour
 {
     [SerializeField] private float launchForce = 5f;
+    [SerializeField] private float minimumSpeed = 3f;
+    [SerializeField] private float launchTorque = 2f;
     [SerializeField] private Transform paddle;
 
     private Rigidbody cubezillaRb;
@@ -29,6 +31,11 @@ public class Cubezilla : MonoBehaviour
         }
     }
 
+    private void FixedUpdate()
+    {
+        MaintainSpeed();
+    }
+
     private void Launch()
     {
         isAttached = false;
@@ -37,8 +44,19 @@ public class Cubezilla : MonoBehaviour
         Vector3 launchDirection = new Vector3(0.5f, 1f, 0f).normalized;
 
         cubezillaRb.AddForce(launchDirection * launchForce, ForceMode.Impulse);
+        cubezillaRb.AddTorque(Vector3.forward * launchTorque, ForceMode.Impulse);
+    }
+    private void MaintainSpeed()
+    {
+        if (isAttached)
+        {
+            return;
+        }
+
+        if (cubezillaRb.linearVelocity.magnitude < minimumSpeed)
+        {
+            cubezillaRb.linearVelocity = cubezillaRb.linearVelocity * minimumSpeed;
+        }
     }
 
 }
-
-
