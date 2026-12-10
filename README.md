@@ -22,14 +22,17 @@ The current concept explores:
 
 ## Current Status
 
-**Early Prototype / Exploration**
 
-Development is beginning with a deliberately small gray-box prototype focused on proving the basic interaction:
+Early Prototype / Exploration - Temporarily Paused
+The initial gray-box prototype has successfully established several of the core Breakout interactions:
 
-1. Keep Cubezilla contained within the play space.
-2. Redirect Cubezilla with a movable paddle.
-3. Destroy a simple block field through collisions.
-4. Protect the intrusion cylinder when Cubezilla returns.
+1. Cubezilla remains contained within the intended play axis.
+2. The paddle can redirect Cubezilla through physics collisions.
+3. Cubezilla maintains enough movement to avoid settling into stalled gameplay.
+4. Blocks respond to collisions, can track multiple hit points, and are destroyed when their hit points are exhausted.
+The next major prototype milestone is building the larger hexagonal play environment and exploring how the existing mechanics behave within it. This will also provide an opportunity to learn and experiment with Unity ProBuilder.
+Development is temporarily paused while I work on another small learning project. Cubezilla Breakout remains an active project and will return at the hex-environment / ProBuilder milestone.
+
 
 The larger mechanics, progression systems, visual effects, and narrative will be explored only after that core interaction is fun.
 
