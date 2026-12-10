@@ -30,6 +30,7 @@ The initial gray-box prototype has successfully established several of the core 
 2. The paddle can redirect Cubezilla through physics collisions.
 3. Cubezilla maintains enough movement to avoid settling into stalled gameplay.
 4. Blocks respond to collisions, can track multiple hit points, and are destroyed when their hit points are exhausted.
+
 The next major prototype milestone is building the larger hexagonal play environment and exploring how the existing mechanics behave within it. This will also provide an opportunity to learn and experiment with Unity ProBuilder.
 Development is temporarily paused while I work on another small learning project. Cubezilla Breakout remains an active project and will return at the hex-environment / ProBuilder milestone.
 
