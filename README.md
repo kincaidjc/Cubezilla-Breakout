@@ -34,8 +34,6 @@ The next major prototype milestone is building the larger hexagonal play environ
 Development is temporarily paused while I work on another small learning project. Cubezilla Breakout remains an active project and will return at the hex-environment / ProBuilder milestone.
 
 
-The larger mechanics, progression systems, visual effects, and narrative will be explored only after that core interaction is fun.
-
 ## Development
 
 Cubezilla Breakout is being built in **Unity** as part of my ongoing game-development learning and portfolio work under **Kincaid Games**.
